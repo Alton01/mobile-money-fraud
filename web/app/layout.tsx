@@ -36,8 +36,8 @@ export const viewport: Viewport = {
 
 const NAV = [
   { href: "/", label: "Live demo", short: "Live" },
-  { href: "/check", label: "Check a transaction", short: "Check" },
-  { href: "/about", label: "About the model", short: "About" },
+  { href: "/check", label: "Check a Transaction", short: "Check" },
+  { href: "/about", label: "About the App", short: "About" },
 ]
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
