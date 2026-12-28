@@ -7,14 +7,14 @@ from typing import Literal
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 
-#Scoring engine: loads the models once and scores mobile money transactions.
+#Scoring engine: loads the models once and scores fraudulent bank transactions.
 import engine
 from schemas import DemoItem, DemoResponse, ScoreRequest, ScoreResult
 
 app = FastAPI(
-    title="Mobile Money Fraud Detection API",
+    title="Bank Fraud Detection API",
     version="1.0.0",
-    description="Scores mobile money transfers and cash-outs with XGBoost (FAIR and SMART), "
+    description="Scores fraudulent bank transactions with XGBoost (FAIR and SMART), "
                 "an autoencoder and a simple rule. Trained on PaySim synthetic data.",
 )
 

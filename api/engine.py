@@ -1,4 +1,4 @@
-"""Scoring engine: loads the models once and scores mobile money transactions."""
+"""Scoring engine: loads the models once and scores fraudulent bank transactions."""
 
 import json
 from pathlib import Path

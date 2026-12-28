@@ -5,7 +5,7 @@ import { CheckForm } from "@/components/check-form"
 
 export const metadata: Metadata = {
   title: "Check a transaction",
-  description: "Type in a mobile money transfer or cash-out and see how each fraud model scores it, and why.",
+  description: "Type in a bank transfer or cash-out and see how each fraud model scores it, and why.",
 }
 
 export default function CheckPage() {

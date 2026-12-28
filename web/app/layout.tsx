@@ -20,11 +20,11 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FraudPred: Mobile Money Fraud Detection",
+    default: "FraudPred: Bank Fraud Detection",
     template: "%s | FraudPred",
   },
   description:
-    "Scores mobile money transfers and cash-outs for fraud with XGBoost, an autoencoder and a simple rule, with plain-English reasons and cost-based alerts.",
+    "Scores bank transfers and cash-outs for fraud with XGBoost, an autoencoder and a simple rule, with plain-English reasons and cost-based alerts.",
 }
 
 export const viewport: Viewport = {
