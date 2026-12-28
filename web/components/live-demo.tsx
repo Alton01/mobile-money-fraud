@@ -265,7 +265,7 @@ export function LiveDemo() {
             {flaggedCases.length === 0 ? (
               <p className="text-sm text-muted-foreground">Nothing flagged yet.</p>
             ) : (
-              <div className="max-h-[420px] overflow-y-auto">
+              <div className="max-h-105 overflow-y-auto">
                 <Table>
                   <TableHeader>
                     <TableRow>

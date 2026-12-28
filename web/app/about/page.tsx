@@ -8,7 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 export const metadata: Metadata = {
   title: "About the model",
   description:
-    "How FraudPred detects mobile money fraud: PaySim data, leakage checks, XGBoost versus an autoencoder, cost-based alerts, SHAP explanations and honest test results.",
+    "How FraudPred detects bank fraud: PaySim data, leakage checks, XGBoost versus an autoencoder, cost-based alerts, SHAP explanations and honest test results.",
 }
 
 type SectionProps = { title: string; description?: string; className?: string; children: React.ReactNode }
@@ -78,7 +78,7 @@ export default function AboutPage() {
       <section className="w-full space-y-3 text-center">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">About the model</h1>
         <p className="text-lg font-medium sm:text-xl">
-          FraudPred scores mobile money transfers and cash-outs for fraud, explains its reasons, and chooses alerts by
+          FraudPred scores bank transfers and cash-outs for fraud, explains its reasons, and chooses alerts by
           cost.
         </p>
         <p className="text-sm text-muted-foreground sm:text-base">
@@ -90,7 +90,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <Section title="The data" description="PaySim: synthetic mobile money transactions based on a real African service.">
+      <Section title="The data" description="PaySim: synthetic bank transactions based on a real African service.">
         <p>
           PaySim is a research simulator built from one month of real financial logs of a mobile money service in an
           African country. It copies the real service&apos;s patterns and then adds fraud carried out by simulated
@@ -215,7 +215,7 @@ export default function AboutPage() {
           <a className="underline underline-offset-4" href="https://www.kaggle.com/datasets/ealaxi/paysim1" target="_blank" rel="noreferrer">
             https://www.kaggle.com/datasets/ealaxi/paysim1
           </a>
-          ). PaySim was created by Lopez-Rojas and colleagues (2016).
+          ).
         </p>
       </Section>
 
