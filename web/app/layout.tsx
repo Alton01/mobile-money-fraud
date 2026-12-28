@@ -49,7 +49,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
               <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
                 <Link href="/" className="flex items-center gap-2 font-semibold">
-                  <span className="flex size-8 items-center justify-center rounded-lg bg-indigo-600 text-white">
+                  <span className="hidden sm:flex size-8 items-center justify-center rounded-lg bg-indigo-600 text-white">
                     <ShieldAlert className="size-5" aria-hidden />
                   </span>
                   <span className="text-lg tracking-tight">FraudPred</span>
